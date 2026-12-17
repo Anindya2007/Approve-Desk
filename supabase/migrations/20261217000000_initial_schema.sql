@@ -66,7 +66,7 @@ using (
   )
 );
 
-create policy "Creators can cancel their requests"
+create policy "Creators can submit or cancel their requests"
 on public.requests for update to authenticated
 using (
   created_by = (select auth.uid())
@@ -78,7 +78,7 @@ using (
 )
 with check (
   created_by = (select auth.uid())
-  and status = 'cancelled'
+  and status in ('submitted', 'cancelled')
   and exists (
     select 1 from public.profiles p
     where p.id = (select auth.uid()) and p.role = 'Creator'
