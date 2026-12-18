@@ -8,10 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "db:pull": "supabase db pull",
-    "db:push": "supabase db push",
-    "db:migration:new": "supabase migration new",
-    "db:types": "supabase gen types typescript --linked > src/types/database.types.ts",
+    "db:migrate": "node scripts/migrate.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -21,20 +18,21 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
-    "supabase": "^3.7.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.120.1",
+    "better-auth": "^1.7.30",
     "next": "^16.5.3",
+    "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
     "zod": "^4.6.7"
   }
 }

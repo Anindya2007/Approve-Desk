@@ -9,8 +9,7 @@ export async function POST(request: NextRequest) {
     return parsed.errorResponse;
   }
 
-  const callbackUrl = `${request.nextUrl.origin}/auth/callback`;
-  const result = await signupUser(parsed.data, callbackUrl);
+  const result = await signupUser(parsed.data);
 
   if (!result.ok) {
     return NextResponse.json({ error: result.error }, { status: result.status });

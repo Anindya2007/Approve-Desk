@@ -8,4 +8,3 @@ next-env.d.ts
 .env*.local
 dist/
 *.tsbuildinfo
-supabase/.temp/
