@@ -9,8 +9,8 @@ interface AuthCardProps {
 
 export function AuthCard({ title, subtitle, footer, children }: AuthCardProps) {
   return (
-    <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center px-6 py-12">
-      <div className="rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
+    <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center px-4 py-8 sm:px-6 sm:py-12">
+      <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         <h1 className="text-2xl font-bold text-slate-900">{title}</h1>
         <p className="mt-2 text-sm text-slate-600">{subtitle}</p>
         {children}
