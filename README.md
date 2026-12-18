@@ -10,6 +10,8 @@ Built with **Next.js, TypeScript, Better Auth, and Neon PostgreSQL**, RequestHub
 
 **GitHub Repository:** https://github.com/Anindya2007/Approve-Desk
 
+**Video Walkthrough:** https://drive.google.com/file/d/1HZ6Sl6JcvZ1i8r9OzUBZ2WVsjj4_Ggxu/view?usp=drive_link
+
 ---
 
 ## Features
